@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-27T20:03:45.897Z",
+ "fetchedAt": "2026-12-04T19:47:27.038Z",
  "dnr": [
   {
    "title": "Weekly Fishing Report: November 4, 2026",
@@ -523,6 +523,19 @@
    "feedUrl": "https://gateslodge.com/category/fishing-report/feed/",
    "items": [
     {
+     "title": "Pike, brown trout, and open water",
+     "date": "2026-12-03T15:03:53.000Z",
+     "url": "https://gateslodge.com/2026/12/pike-brown-trout-and-open-water/",
+     "excerpt": "There are a few among us who crave first ice, and the joys of ice fishing, but I’m not one of them. I’m enjoying this mild winter, and so are…",
+     "terms": [
+      "streamers",
+      "nymphing",
+      "nymph",
+      "olive",
+      "tan"
+     ]
+    },
+    {
      "title": "The Lucky Hat",
      "date": "2026-11-27T14:40:30.000Z",
      "url": "https://gateslodge.com/2026/11/the-lucky-hat/",
@@ -582,22 +595,6 @@
       "spawn",
       "black",
       "eggs"
-     ]
-    },
-    {
-     "title": "Rain and Shine",
-     "date": "2026-10-22T14:31:39.000Z",
-     "url": "https://gateslodge.com/2026/10/rain-and-shine/",
-     "excerpt": "Used Rods and Reels: List at end of this Fishing Report! Yeah, it’s better on the rainy days. This week has been beautiful [read: tough fishing] in a way that…",
-     "terms": [
-      "streamers",
-      "dry fly",
-      "bugger",
-      "nymphs",
-      "spawn",
-      "nymph",
-      "black",
-      "bwos"
      ]
     }
    ]
