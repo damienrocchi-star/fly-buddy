@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T03:03:14.668Z",
+ "fetchedAt": "2026-12-17T17:15:37.843Z",
  "dnr": [
   {
    "title": "Weekly Fishing Report: November 4, 2026",
@@ -521,6 +521,21 @@
    "feedUrl": "https://gateslodge.com/category/fishing-report/feed/",
    "items": [
     {
+     "title": "This Season, Next Season",
+     "date": "2026-12-17T13:55:39.000Z",
+     "url": "https://gateslodge.com/2026/12/this-season-next-season/",
+     "excerpt": "Every year, right around now, I feel last season fade and the promise of the next season start to warm the mind. Some of this is work: There is much…",
+     "terms": [
+      "brown drake",
+      "high water",
+      "streamers",
+      "purple",
+      "yellow",
+      "white",
+      "olive"
+     ]
+    },
+    {
      "title": "Old Sayings",
      "date": "2026-12-09T17:57:18.000Z",
      "url": "https://gateslodge.com/2026/12/old-sayings/",
@@ -577,24 +592,6 @@
       "beads",
       "nymph",
       "dry"
-     ]
-    },
-    {
-     "title": "November…Rain, Snow, Sleet",
-     "date": "2026-11-12T16:23:55.000Z",
-     "url": "https://gateslodge.com/2026/11/november-rain-snow-sleet/",
-     "excerpt": "Matt Pittman has been fishing — and catching. It’s been great streamer fishing for post-spawn trout and I thought we all could use a few pics. The overnight rain is about…",
-     "terms": [
-      "chartreuse",
-      "stripping",
-      "streamer",
-      "dry fly",
-      "nymphs",
-      "orange",
-      "black",
-      "white",
-      "olive",
-      "eggs"
      ]
     }
    ]
