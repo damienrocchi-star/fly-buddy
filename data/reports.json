@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T17:51:42.282Z",
+ "fetchedAt": "2026-12-28T21:35:58.400Z",
  "dnr": [
   {
    "title": "Weekly Fishing Report: November 4, 2026",
@@ -288,6 +288,21 @@
    "feedUrl": "https://nomadanglers.com/blogs/michigan-fishing-report.atom",
    "items": [
     {
+     "title": "December 28th 2026",
+     "date": "2026-12-28T15:06:39.000Z",
+     "url": "https://nomadanglers.com/blogs/michigan-fishing-report/december-28th-2026",
+     "excerpt": "Merry Christmas, Happy Holidays, and Happy New Year! I figured I’d jump on and get a report up for all of you that have some time off and are looking to fish. The conditions and weather have really been all over the place. From days in the high 20’s to the low 50’s, we’ve seen the full spectrum.…",
+     "terms": [
+      "swinging",
+      "sculpin",
+      "swung",
+      "black",
+      "olive",
+      "bead",
+      "tan"
+     ]
+    },
+    {
      "title": "December 11th 2026",
      "date": "2026-12-11T17:15:36.000Z",
      "url": "https://nomadanglers.com/blogs/michigan-fishing-report/december-11th-2026",
@@ -345,22 +360,6 @@
       "caddis",
       "olive",
       "ants",
-      "hex"
-     ]
-    },
-    {
-     "title": "June 23rd 2026",
-     "date": "2026-06-23T16:29:15.000Z",
-     "url": "https://nomadanglers.com/blogs/michigan-fishing-report/june-23rd-2026",
-     "excerpt": "Last week was a bit tough on the dry fly front. I was able to get out of the shop for a few days on the water up north. Unfortunately the weather did not really cooperate and it made for a tough couple of days of fishing. Early in the week we had some cloudy weather which made for a good iso bite…",
-     "terms": [
-      "dirty water",
-      "high water",
-      "heavy rain",
-      "streamer",
-      "dry fly",
-      "swing",
-      "isos",
       "hex"
      ]
     }
