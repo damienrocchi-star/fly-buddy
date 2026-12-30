@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T21:35:58.400Z",
+ "fetchedAt": "2026-12-30T23:26:35.587Z",
  "dnr": [
   {
    "title": "Weekly Fishing Report: November 4, 2026",
@@ -508,6 +508,21 @@
    "feedUrl": "https://gateslodge.com/category/fishing-report/feed/",
    "items": [
     {
+     "title": "Lasts",
+     "date": "2026-12-30T00:43:52.000Z",
+     "url": "https://gateslodge.com/2026/12/lasts/",
+     "excerpt": "Some years it feels that “the New Year” should begin on April 1st but this year January 1st feels about right. There has been no winter up here. No plow…",
+     "terms": [
+      "rivers are high",
+      "chartreuse",
+      "streamer",
+      "midges",
+      "yellow",
+      "white",
+      "olive"
+     ]
+    },
+    {
      "title": "This Season, Next Season",
      "date": "2026-12-17T13:55:39.000Z",
      "url": "https://gateslodge.com/2026/12/this-season-next-season/",
@@ -566,19 +581,6 @@
       "olive",
       "egg",
       "tan"
-     ]
-    },
-    {
-     "title": "The Fourth Season",
-     "date": "2026-11-19T17:04:04.000Z",
-     "url": "https://gateslodge.com/2026/11/the-fourth-season-2/",
-     "excerpt": "It was sometime last week when a fellow came walking under my bow stand shouldering fifty pounds of sugar beets that I knew I was ready to go fly fishing.…",
-     "terms": [
-      "streamers",
-      "nymphs",
-      "beads",
-      "nymph",
-      "dry"
      ]
     }
    ]
